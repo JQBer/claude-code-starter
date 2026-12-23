@@ -1,0 +1,8 @@
+{
+  "name": "starter",
+  "version": "1.0.0",
+  "description": "Four skills, three subagents and a guard hook for everyday work in Claude Code",
+  "author": { "name": "REDDYX", "url": "https://reddyx.xyz" },
+  "homepage": "https://github.com/JQBer/claude-code-starter",
+  "license": "MIT"
+}

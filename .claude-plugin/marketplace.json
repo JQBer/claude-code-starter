@@ -1,0 +1,8 @@
+{
+  "name": "claude-code-starter",
+  "owner": { "name": "REDDYX", "url": "https://reddyx.xyz" },
+  "metadata": { "description": "Skills, subagents and a guard hook for everyday work in Claude Code" },
+  "plugins": [
+    { "name": "starter", "source": "./", "description": "Four skills, three subagents and a guard hook" }
+  ]
+}
